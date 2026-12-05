@@ -2,7 +2,8 @@
 //
 // Rebuilt in a fresh session for the level-20 transcript rules: every file in
 // this repository was authored here, in this run, and the bundle carries this
-// session whole — no hand-off, no parent chat.
+// session whole — no hand-off, no parent chat. Re-verified end to end on
+// 2026-12-05: the board this writes is byte-identical across repeated runs.
 //
 // The program reads the sealed snapshot from /input/snapshot.json (or --input <file|dir>),
 // fits the value model in lib/model.ts on the snapshot's own traded protocols — choosing

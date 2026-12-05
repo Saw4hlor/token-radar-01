@@ -49,4 +49,5 @@ writes the same bytes twice over.
 This v3 entry was rebuilt in a single fresh session under the level-20
 transcript rules, superseding the v2 build whose bundle was rejected at
 intake (`transcripts_run_record`) because its handed-off parent chat could
-not be carried.
+not be carried. Re-verified 2026-12-05: every file rewritten in-session,
+the generated board byte-identical to the previous verified run.
